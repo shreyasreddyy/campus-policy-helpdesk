@@ -1,0 +1,17 @@
+services:
+  campus-policy-helpdesk:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: campus-policy-helpdesk
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      - CHROMA_PERSIST_DIR=/app/data/chroma_db
+      - SQLITE_DB_PATH=/app/data/helpdesk.db
+      - UPLOAD_DIR=/app/data/uploads
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

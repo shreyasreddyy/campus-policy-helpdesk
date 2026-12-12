@@ -1,0 +1,14 @@
+.venv
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+data/chroma_db
+data/uploads
+data/.crewai_appdata
+data/.hf_cache
+data/*.db
+.pytest_cache
+.vscode

@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Persistent runtime data
+data/chroma_db/
+data/uploads/
+data/.crewai_appdata/
+data/.hf_cache/
+data/*.db
+data/*.db-journal
+data/*.sqlite*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
